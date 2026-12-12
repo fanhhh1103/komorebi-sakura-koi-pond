@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>komorebi · 盛夏樱花锦鲤池 × AI娘</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="canvas-wrap"></div>
+
+  <div id="hud">
+    <!-- Top-left poetic title -->
+    <div class="title-block">
+      <div class="title-main">komorebi <span class="kanji">桜池</span></div>
+      <div class="title-sub">盛夏樱花锦鲤池 · 实时水体折射 × AI 娘互动</div>
+    </div>
+
+    <!-- Top-right camera presets & audio -->
+    <div class="top-right">
+      <div class="cam-pills" id="cam-pills">
+        <button class="pill active" data-cam="overview" title="全景俯拍 (1)">1 全景</button>
+        <button class="pill" data-cam="boat" title="纸船大肥鱼近景 (2)">2 纸船</button>
+        <button class="pill" data-cam="shore" title="岸边大橘与哈基米 (3)">3 池岸</button>
+      </div>
+      <button class="icon-btn" id="btn-sound" title="开关夏日治愈音效 (M)">🔇</button>
+      <button class="icon-btn" id="btn-hide" title="隐藏/显示界面 (H)">👁️</button>
+    </div>
+
+    <!-- Bottom interactive toolbar -->
+    <div class="bottom-dock">
+      <div class="tool-hint" id="tool-hint">按住水面划动拨水 · 惊鱼散花摇纸船</div>
+      <div class="toolbar" id="toolbar">
+        <button class="tool-btn active" data-tool="wave" title="按住水面划动拨水 (Q)">
+          <span class="key">1</span>
+          <span class="ico">🌊</span>
+          <span class="lbl">拨水</span>
+        </button>
+        <button class="tool-btn" data-tool="pebble" title="点击水面投石溅花 (W)">
+          <span class="key">2</span>
+          <span class="ico">🪨</span>
+          <span class="lbl">扔石子</span>
+        </button>
+        <button class="tool-btn" data-tool="rice" title="撒白米饭召唤鱼群干饭 (E)">
+          <span class="key">3</span>
+          <span class="ico">🍚</span>
+          <span class="lbl">撒米饭</span>
+        </button>
+        <button class="tool-btn" data-tool="petal" title="吹落漫天樱瓣与浮叶 (R)">
+          <span class="key">4</span>
+          <span class="ico">🌸</span>
+          <span class="lbl">落樱</span>
+        </button>
+        <button class="tool-btn" data-tool="boat" title="放一叶折纸小船入水 (T)">
+          <span class="key">5</span>
+          <span class="ico">⛵</span>
+          <span class="lbl">放纸船</span>
+        </button>
+        <button class="tool-btn toggle" id="btn-rain" data-tool="rain" title="一键切换盛夏骤雨 (Space)">
+          <span class="key">6</span>
+          <span class="ico">🌧️</span>
+          <span class="lbl">骤雨</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom-right tiny hotkey note -->
+    <div class="corner-note">
+      <span><kbd>H</kbd> 隐藏界面</span>
+      <span><kbd>滚轮</kbd> 缩放 · <kbd>右键</kbd> 旋转</span>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
